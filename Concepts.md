@@ -1,3 +1,5 @@
+# Concepts
+
 DonutScript have various concepts, like variables and functions. 
 
 ## Variables
